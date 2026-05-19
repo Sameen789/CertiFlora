@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CertiFlora - Eco Action. Verified.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item active" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home-view" class="view-section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h2 data-i18n="hero-title">Verified Student Impact, <br><span>Rooted in Tech.</span></h2>
+                    <p data-i18n="hero-desc">CertiFlora is an international-grade, AI-driven verification platform and reward ecosystem built for school environmental stewardship. Submit photos of your eco-actions and claim instant verified green credentials.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="dashboard.html" data-i18n="hero-btn-start">Get Started</a>
+                        <a class="btn btn-outline" href="leaderboard.html" data-i18n="hero-btn-explore">Explore Standings</a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphics" style="position: relative; display: flex; align-items: center; justify-content: center;">
+                    <div class="globe-viewport">
+                        <div class="globe-canvas">
+                            <div class="globe-world">
+                                <div class="globe-circle globe-meridian-1"></div>
+                                <div class="globe-circle globe-meridian-2"></div>
+                                <div class="globe-circle globe-meridian-3"></div>
+                                <div class="globe-circle globe-meridian-4"></div>
+                                <div class="globe-circle globe-parallel-1"></div>
+                                <div class="globe-circle globe-parallel-2"></div>
+                                <div class="globe-circle globe-parallel-3"></div>
+                            </div>
+                            <div class="globe-glow-core"></div>
+                        </div>
+                    </div>
+
+                    <div class="hero-graphics-overlay" style="z-index: 5; background: rgba(6, 12, 10, 0.5); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border-radius: 12px; padding: 1.5rem; margin: 1.5rem; width: calc(100% - 3rem);">
+                        <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); margin-bottom: 0.5rem; font-weight: 700;" data-i18n="hero-g-mission">Global Mission</span>
+                        <h3 style="font-size: 1.4rem; font-weight: 700;" data-i18n="hero-g-text">Empowering the next-generation of climate guardians through precise verification technology.</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-strip">
+                <div class="stat-item">
+                    <h3>1,248</h3>
+                    <p data-i18n="stat-1">Trees Planted & Verified</p>
+                </div>
+                <div class="stat-item">
+                    <h3>14,850</h3>
+                    <p data-i18n="stat-2">Plastic Bottles Recycled</p>
+                </div>
+                <div class="stat-item">
+                    <h3>3,420 kg</h3>
+                    <p data-i18n="stat-3">Total Carbon Offset</p>
+                </div>
+            </div>
+
+            <h3 class="section-title" data-i18n="wf-title">Automated Verification Workflow</h3>
+            <p class="section-subtitle" data-i18n="wf-sub">Our cutting-edge pipeline ensures absolute transparency and rewards genuine impact in just three transparent phases.</p>
+            
+            <div class="grid-3">
+                <div class="card">
+                    <div class="feature-icon">📸</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="wf-c1-t">1. Capture & Upload</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="wf-c1-d">Students document their sustainable deeds (tree planting, recycling collection) and instantly submit images via the intuitive dashboard center.</p>
+                </div>
+                <div class="card">
+                    <div class="feature-icon">🤖</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="wf-c2-t">2. AI Validation Checks</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="wf-c2-d">Advanced computer vision algorithms scan metadata, cross-reference authenticity logs, and ensure strict compliance with strict botanical parameters.</p>
+                </div>
+                <div class="card">
+                    <div class="feature-icon">📈</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="wf-c3-t">3. Earn Verified Points</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="wf-c3-d">Once approved, dynamic impact tokens (XP) scale to your live profile, ascending your tier rank across regional educational leaderboards.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="premium-footer">
+        <div class="footer-grid">
+            <div class="footer-brand-col">
+                <div class="footer-logo">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                    <span>CertiFlora</span>
+                </div>
+                <p class="footer-tagline">Next-generation ecological asset verification engine validating student-led carbon metrics and planetary stewardship workflows.</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Platform Hub</h4>
+                <ul>
+                    <li><a href="index.html">Home Ecosystem</a></li>
+                    <li><a href="dashboard.html">Student Workspace</a></li>
+                    <li><a href="leaderboard.html">National Standings</a></li>
+                    <li><a href="rewards.html">Rewards Marketplace</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="events.html">Climate Events</a></li>
+                    <li><a href="about.html">About Initiative</a></li>
+                    <li><a href="login.html">Identity Gateway</a></li>
+                </ul>
+            </div>
+            <div class="footer-sponsors-col">
+                <h4>Official Corporate Sponsors</h4>
+                <div class="sponsors-grid">
+                    <div class="sponsor-slot" title="EcoCorp Solutions">
+                        <span class="sponsor-icon">🌿</span> EcoCorp
+                    </div>
+                    <div class="sponsor-slot" title="Planetary Ventures">
+                        <span class="sponsor-icon">🌍</span> Planetary
+                    </div>
+                    <div class="sponsor-slot" title="BioTech Trust">
+                        <span class="sponsor-icon">🧬</span> BioTech
+                    </div>
+                    <div class="sponsor-slot" title="GreenTech Capital">
+                        <span class="sponsor-icon">⚡</span> GreenTech
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+        </div>
+    </footer>
+
+    <div class="privacy-banner" id="cookie-banner">
+        <div class="privacy-content">
+            <h5 data-i18n="cookie-title">We value your data privacy structural protocols</h5>
+            <p data-i18n="cookie-desc">Our secure cloud architecture applies cookies and client state hashes to optimize structural processing flows and assure system authentication consistency.</p>
+        </div>
+        <div class="privacy-actions">
+            <button class="privacy-btn reject" onclick="closeBanner()" data-i18n="cookie-rej">Reject All</button>
+            <button class="privacy-btn accept" onclick="closeBanner()" data-i18n="cookie-acc">Accept All</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

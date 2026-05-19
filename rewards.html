@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewards Store - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item active" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="rewards-view" class="view-section active">
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;" data-i18n="rw-title">Ecosystem Rewards Store</h2>
+            <p style="color: var(--text-muted); margin-bottom: 3rem;" data-i18n="rw-sub">Redeem accumulated validation scores for certified badges, official digital citations, or environmental utility tokens.</p>
+
+            <div class="reward-grid">
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" data-i18n="rw-c1-tg">Official Citation</span>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;" data-i18n="rw-c1-t">National Eco Citizen Certificate</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;"> <span data-i18n="rw-c1-d">Download a verified, government school authority backed climate action framework certificate validating your structural inputs.</span></p>
+                    </div>
+                    <div>
+                        <div class="reward-cost">1,000 XP</div>
+                        <button class="btn" style="width: 100%; justify-content: center;" onclick="handleRedeem('cert')" data-i18n="rw-btn">Redeem Asset</button>
+                    </div>
+                </div>
+
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" data-i18n="rw-c2-tg">Profile Badge</span>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;" data-i18n="rw-c2-t">Carbon Neutral Guardian Badge</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;"><span data-i18n="rw-c2-d">Unlock an elite animated graphic tag item to showcase adjacent your forum identity and cross-platform profile modules.</span></p>
+                    </div>
+                    <div>
+                        <div class="reward-cost">2,500 XP</div>
+                        <button class="btn" style="width: 100%; justify-content: center;" onclick="handleRedeem('badge')" data-i18n="rw-btn">Redeem Asset</button>
+                    </div>
+                </div>
+
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" data-i18n="rw-c3-tg">Material Prize</span>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;" data-i18n="rw-c3-t">Eco Botanical Research Toolkit</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;"><span data-i18n="rw-c3-d">Claim high-durability sustainable instruments, organic nutrient matrices, and high-yield sapling cultivars for physical projects.</span></p>
+                    </div>
+                    <div>
+                        <div class="reward-cost">4,000 XP</div>
+                        <button class="btn" style="width: 100%; justify-content: center;" onclick="handleRedeem('kit')" data-i18n="rw-btn">Redeem Asset</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

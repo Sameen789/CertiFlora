@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item active" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="dashboard-view" class="view-section active">
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;" data-i18n="db-title">Student Workspace</h2>
+            
+            <div class="db-layout">
+                <div class="profile-sidebar card">
+                    <div class="user-avatar-container">
+                        <div class="user-avatar">DD</div>
+                    </div>
+                    <h3>Dinush Dilhara</h3>
+                    <span class="badge" data-i18n="db-user-badge">Eco Warrior • Tier 4</span>
+                    
+                    <div class="xp-display">
+                        <span style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;" data-i18n="db-xp-lbl">Total Impact Score</span>
+                        <h4>4,850 XP</h4>
+                    </div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <div class="info-row"><span data-i18n="db-i-loc">School Location</span><span>Colombo, LK</span></div>
+                        <div class="info-row"><span data-i18n="db-i-sub">Submissions</span><span data-i18n="db-i-sub-v">24 Approved</span></div>
+                        <div class="info-row"><span data-i18n="db-i-rank">Global Rank</span><span data-i18n="db-i-rank-v">#14 Overall</span></div>
+                    </div>
+                </div>
+
+                <div class="main-dashboard-content">
+                    <div class="card" style="margin-bottom: 2rem;">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px;" data-i18n="db-hub-t">🚀 Action Hub</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;" data-i18n="db-hub-d">Upload pristine, unedited images of your active field progress. Our server validation engine will execute verification checks immediately.</p>
+                        
+                        <div class="upload-zone" onclick="simulateUpload()">
+                            <div class="upload-icon">📤</div>
+                            <h4 id="upload-status" style="font-size: 1.1rem; margin-bottom: 0.5rem;" data-i18n="db-up-t">Drop your verification capture here</h4>
+                            <p style="color: var(--text-muted); font-size: 0.85rem;" data-i18n="db-up-d">Supports PNG, JPEG up to 12MB. Click anywhere to test file processing pipeline.</p>
+                        </div>
+                    </div>
+
+                    <h3 style="font-size: 1.3rem; margin-bottom: 1rem;" data-i18n="db-foot-t">Personal Ecological Footprint</h3>
+                    <div class="grid-3" style="margin: 0 0 2rem 0;">
+                        <div class="card">
+                            <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="db-f1-t">Carbon Abatement</span>
+                            <h4 style="font-size: 1.6rem; color: var(--primary); margin: 0.5rem 0;">142.5 kg CO₂e</h4>
+                            <div class="progress-bar-container"><div class="progress-fill" style="width: 75%;"></div></div>
+                        </div>
+                        <div class="card">
+                            <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="db-f2-t">Afforestation Unit</span>
+                            <h4 style="font-size: 1.6rem; color: var(--primary); margin: 0.5rem 0;"><span data-i18n="db-f2-v">12 Trees Live</span></h4>
+                            <div class="progress-bar-container"><div class="progress-fill" style="width: 60%;"></div></div>
+                        </div>
+                        <div class="card">
+                            <span style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="db-f3-t">Waste Diverted</span>
+                            <h4 style="font-size: 1.6rem; color: var(--primary); margin: 0.5rem 0;"><span data-i18n="db-f3-v">320 Bottles</span></h4>
+                            <div class="progress-bar-container"><div class="progress-fill" style="width: 90%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

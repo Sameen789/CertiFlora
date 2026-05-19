@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item active" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about-view" class="view-section active">
+            <h2 style="font-size: 2.5rem; font-weight: 800; text-align: center; margin-bottom: 0.5rem; letter-spacing: -0.5px;" data-i18n="ab-title">About CertiFlora</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;" data-i18n="ab-sub">Rooted in technology, gamifying climate action to build a sustainable and certified future.</p>
+
+            <div class="card" style="margin-bottom: 2.5rem; padding: 2.5rem;">
+                <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent); font-weight: 700; display: block; margin-bottom: 0.5rem;" data-i18n="ab-c1-tg">Project Overview & Vision</span>
+                <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: #fff;" data-i18n="ab-c1-t">Our Core Mission</h3>
+                <p style="color: var(--text-main); font-size: 1rem; line-height: 1.6; margin-bottom: 1.25rem;" data-i18n="ab-c1-d1">
+                    CertiFlora is a cutting-edge platform designed to mitigate the global carbon footprint by gamifying and incentivizing individual climate action. Users capture and upload real-time photos of their eco-friendly activities—such as tree planting, plastic recycling, or green commuting—to inspire and mobilize communities worldwide.
+                </p>
+                <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;" data-i18n="ab-c1-d2">
+                    <strong>Scientific Credibility:</strong> Moving beyond basic photo sharing, the platform integrates global environmental standards (such as IPCC guidelines) to calculate the actual carbon offset (CO₂ equivalent saved) for every verified action.
+                </p>
+            </div>
+
+            <h3 class="section-title" data-i18n="ab-grid-t">Key Framework Features</h3>
+            <p class="section-subtitle" style="margin-bottom: 2rem;" data-i18n="ab-grid-d">How CertiFlora architecture drives verification and monetization protocols.</p>
+            
+            <div class="grid-3" style="margin-bottom: 3rem;">
+                <div class="card">
+                    <div class="feature-icon">📊</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="ab-feat1-t">Interactive Leaderboard</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="ab-feat1-d">A dynamic points-based system that ranks users based on their verifiable carbon reduction efforts, fostering healthy, community-driven competition.</p>
+                </div>
+                <div class="card">
+                    <div class="feature-icon">🛡️</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="ab-feat2-t">Advanced Verification</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="ab-feat2-d">Employs Geotagging (GPS location metadata) and AI-driven image recognition to prevent fraudulent submissions and ensure data integrity for international auditors.</p>
+                </div>
+                <div class="card">
+                    <div class="feature-icon">🪙</div>
+                    <h4 style="font-size: 1.2rem; margin-bottom: 0.75rem;" data-i18n="ab-feat3-t">User Rewards (Eco-Tokens)</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.5;" data-i18n="ab-feat3-d">Accumulated points are converted into digital "Eco-Tokens," which users can redeem for cash prizes, corporate-sponsored gifts, or discounts on sustainable marketplaces.</p>
+                </div>
+            </div>
+
+            <div class="card" style="margin-bottom: 3rem; padding: 2rem; border-left: 4px solid var(--primary);">
+                <h4 style="font-size: 1.2rem; margin-bottom: 0.5rem; color: #fff;" data-i18n="ab-b2b-t">💼 B2B Carbon Offsetting Model</h4>
+                <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;" data-i18n="ab-b2b-d">CertiFlora aggregates individual environmental contributions into bulk "Carbon Credit Certificates" to sell to corporations seeking to neutralize their operational emissions through CSR funding blocks.</p>
+            </div>
+
+            <h3 class="section-title" data-i18n="ab-team-t">Development Team</h3>
+            <p class="section-subtitle" style="margin-bottom: 2rem;" data-i18n="ab-team-d">The forward-thinking tech innovators behind the CertiFlora Framework ecosystem in Sri Lanka.</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; margin-bottom: 3.5rem;">
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <div class="user-avatar" style="margin: 0 auto 1rem auto; width: 60px; height: 60px; font-size: 1.2rem;">DD</div>
+                    <h4 style="font-size: 1rem; font-weight: 700;">Dinush Dilhara</h4>
+                    <p style="font-size: 0.8rem; color: var(--accent); margin-top: 4px;" data-i18n="ab-role-ld">Lead Developer</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <div class="user-avatar" style="margin: 0 auto 1rem auto; width: 60px; height: 60px; font-size: 1.2rem; background: var(--border-hover);">SA</div>
+                    <h4 style="font-size: 1rem; font-weight: 700;">Sameen Akarsha</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;" data-i18n="ab-role-in">Innovator</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <div class="user-avatar" style="margin: 0 auto 1rem auto; width: 60px; height: 60px; font-size: 1.2rem; background: var(--border-hover);">AN</div>
+                    <h4 style="font-size: 1rem; font-weight: 700;">Anjana</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;" data-i18n="ab-role-in">Innovator</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <div class="user-avatar" style="margin: 0 auto 1rem auto; width: 60px; height: 60px; font-size: 1.2rem; background: var(--border-hover);">CH</div>
+                    <h4 style="font-size: 1rem; font-weight: 700;">Chameli</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;" data-i18n="ab-role-in">Innovator</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <div class="user-avatar" style="margin: 0 auto 1rem auto; width: 60px; height: 60px; font-size: 1.2rem; background: var(--border-hover);">KA</div>
+                    <h4 style="font-size: 1rem; font-weight: 700;">Kaveesha</h4>
+                    <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;" data-i18n="ab-role-in">Innovator</p>
+                </div>
+            </div>
+
+            <h3 class="section-title" data-i18n="ab-cnt-t">Official Contact Information</h3>
+            <div class="card" style="max-width: 500px; margin: 0 auto 2rem auto; padding: 1.5rem;">
+                <div class="info-row" style="padding: 0.75rem 0;"><span data-i18n="ab-c-co">Country of Origin</span><span data-i18n="ab-c-cov">Sri Lanka 🇱🇰</span></div>
+                <div class="info-row" style="padding: 0.75rem 0;"><span>Official Email</span><span style="color: var(--accent);">dinushdilhara72@gmail.com</span></div>
+                <div class="info-row" style="padding: 0.75rem 0; border: none;"><span data-i18n="ab-c-num">Contact Number</span><span>+94 75 990 4894</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

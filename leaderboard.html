@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item active" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="leaderboard-view" class="view-section active">
+            <h2 style="font-size: 2rem; font-weight: 700; text-align: center; margin-bottom: 0.5rem;" data-i18n="lb-title">National Standings</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 3rem;" data-i18n="lb-sub">Compete with climate conscious student change-makers across diverse high school circuits.</p>
+
+            <div class="podium">
+                <div class="podium-place second">
+                    <div class="podium-rank">2</div>
+                    <div class="podium-avatar">AM</div>
+                    <h4 style="font-size: 1rem;" data-i18n="lb-p2-n">Anura Mendis</h4>
+                    <p style="color: var(--primary); font-weight: 700; font-size: 0.9rem; margin-top: 4px;">5,120 XP</p>
+                    <p style="font-size: 0.75rem; color: var(--text-muted);" data-i18n="lb-p2-s">Richmond College</p>
+                </div>
+                <div class="podium-place first">
+                    <div class="podium-rank">1</div>
+                    <div class="podium-avatar" style="font-size: 1.6rem;">SP</div>
+                    <h4 style="font-size: 1.1rem; font-weight: 700;" data-i18n="lb-p1-n">S. Perera</h4>
+                    <p style="color: #fbbf24; font-weight: 700; font-size: 1rem; margin-top: 4px;">6,400 XP</p>
+                    <p style="font-size: 0.75rem; color: var(--text-muted);" data-i18n="lb-p1-s">Royal College</p>
+                </div>
+                <div class="podium-place third">
+                    <div class="podium-rank">3</div>
+                    <div class="podium-avatar">KD</div>
+                    <h4 style="font-size: 1rem;" data-i18n="lb-p3-n">K. De Silva</h4>
+                    <p style="color: var(--primary); font-weight: 700; font-size: 0.9rem; margin-top: 4px;">4,910 XP</p>
+                    <p style="font-size: 0.75rem; color: var(--text-muted);" data-i18n="lb-p3-s">Musaeus College</p>
+                </div>
+            </div>
+
+            <table class="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th data-i18n="tb-h1">Rank</th>
+                        <th data-i18n="tb-h2">Student Name</th>
+                        <th data-i18n="tb-h3">High School Affiliation</th>
+                        <th data-i18n="tb-h4">Verified Actions</th>
+                        <th data-i18n="tb-h5">Impact Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background: rgba(16, 185, 129, 0.04); border-left: 3px solid var(--primary);">
+                        <td><strong>#14</strong></td>
+                        <td><strong data-i18n="tb-r1-n">Dinush Dilhara (You)</strong></td>
+                        <td data-i18n="tb-r1-s">Ananda College</td>
+                        <td><span data-i18n="tb-act-v1">24 Actions</span></td>
+                        <td><strong style="color: var(--accent);">4,850 XP</strong></td>
+                    </tr>
+                    <tr>
+                        <td>#4</td>
+                        <td data-i18n="tb-r2-n">Malith Jayasinghe</td>
+                        <td data-i18n="tb-r2-s">Nalanda College</td>
+                        <td><span data-i18n="tb-act-v2">22 Actions</span></td>
+                        <td>4,730 XP</td>
+                    </tr>
+                    <tr>
+                        <td>#5</td>
+                        <td data-i18n="tb-r3-n">Fathima Ruzna</td>
+                        <td data-i18n="tb-r3-s">Ladies' College</td>
+                        <td><span data-i18n="tb-act-v3">19 Actions</span></td>
+                        <td>4,600 XP</td>
+                    </tr>
+                    <tr>
+                        <td>#6</td>
+                        <td data-i18n="tb-r4-n">Nuwan Thilina</td>
+                        <td data-i18n="tb-r4-s">St. Peter's College</td>
+                        <td><span data-i18n="tb-act-v4">21 Actions</span></td>
+                        <td>4,420 XP</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Events - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item active" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="events-view" class="view-section active">
+            <h2 style="font-size: 2.5rem; font-weight: 800; text-align: center; margin-bottom: 0.5rem; letter-spacing: -0.5px;" data-i18n="ev-title">Climate Action Events</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;" data-i18n="ev-sub">Participate in verified regional environmental drives, maximize your carbon offset, and earn bonus Eco-Tokens.</p>
+
+            <div class="card" style="margin-bottom: 2.5rem; padding: 2.5rem; border: 1px solid var(--accent); background: rgba(16, 185, 129, 0.08);">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 1rem;">
+                    <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: #fbbf24; font-weight: 700; background: rgba(251, 191, 36, 0.1); padding: 4px 8px; border-radius: 4px;" data-i18n="ev-feat-tg">🔥 Active Global Challenge</span>
+                    <span style="font-size: 0.85rem; color: var(--text-muted);"><span data-i18n="ev-feat-end">Ends in:</span> <strong>4 Days</strong></span>
+                </div>
+                <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: #fff;" data-i18n="ev-feat-t">The Mega Afforestation Drive 2026</h3>
+                <p style="color: var(--text-main); font-size: 1rem; line-height: 1.6; margin-bottom: 1.25rem;" data-i18n="ev-feat-d">
+                    Our premium nationwide school circuit competition is live! Plant endemic saplings in your school or home compound, capture the geotagged proof, and submit it. All verified tree-planting submissions during this event receive a **2x XP Multiplier** to boost your national leaderboard standings.
+                </p>
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 1.5rem;">
+                    <div><span style="color: var(--text-muted); font-size: 0.85rem;" data-i18n="ev-feat-r">Event Reward:</span> <strong style="color: var(--accent);" data-i18n="ev-feat-rv">500 XP + Rare Profile Badge</strong></div>
+                    <div><span style="color: var(--text-muted); font-size: 0.85rem;" data-i18n="ev-feat-c">Target Circuit:</span> <strong data-i18n="ev-feat-cv">All Island Schools</strong></div>
+                </div>
+                <a class="btn" href="dashboard.html" style="display: inline-flex;" data-i18n="ev-feat-btn">Submit Event Photo</a>
+            </div>
+
+            <h3 class="section-title" data-i18n="ev-grid-t">Upcoming Regional Drives</h3>
+            <p class="section-subtitle" style="margin-bottom: 2rem;" data-i18n="ev-grid-d">Mark your calendar and prepare your community frameworks for collective impact.</p>
+            
+            <div class="reward-grid" style="margin-bottom: 3rem;">
+                
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" style="background: rgba(16, 185, 129, 0.1); color: var(--accent);" data-i18n="ev-c1-tg">June 05 - World Environment Day</span>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; margin-top: 0.5rem;" data-i18n="ev-c1-t">Zero-Plastic School Cleanups</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;" data-i18n="ev-c1-d">Collect discarded PET bottles and plastic waste within your school premises. Group submissions will be audited by our AI engine to allocate bulk Eco-Tokens for corporate sustainable gift redemption.</p>
+                    </div>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="info-row" style="padding: 0.5rem 0;"><span data-i18n="ev-aud">Audit Status</span><span data-i18n="ev-c1-audv">IPCC Compliant</span></div>
+                        <button class="btn btn-outline" style="width: 100%; justify-content: center;" onclick="handleEventReg('plastic')" data-i18n="ev-reg-btn">Register for Event</button>
+                    </div>
+                </div>
+
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" style="background: rgba(16, 185, 129, 0.1); color: var(--accent);" data-i18n="ev-c2-tg">June 22 - Green Commute</span>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; margin-top: 0.5rem;" data-i18n="ev-c2-t">The Low-Carbon Mobility Week</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;" data-i18n="ev-c2-d">Log your travel footprints! Take a photo of you walking, cycling, or using public school transport instead of private vehicles. Our AI cross-checks travel metadata to verify the CO₂ equivalent saved.</p>
+                    </div>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="info-row" style="padding: 0.5rem 0;"><span data-i18n="ev-aud">Audit Status</span><span data-i18n="ev-c2-audv">GPS Verified</span></div>
+                        <button class="btn btn-outline" style="width: 100%; justify-content: center;" onclick="handleEventReg('commute')" data-i18n="ev-reg-btn">Register for Event</button>
+                    </div>
+                </div>
+
+                <div class="card reward-card">
+                    <div>
+                        <span class="reward-tag" style="background: rgba(16, 185, 129, 0.1); color: var(--accent);" data-i18n="ev-c3-tg">July 10 - CSR Corporate Sync</span>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; margin-top: 0.5rem;" data-i18n="ev-c3-t">B2B Carbon Credit Summit</h3>
+                        <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;" data-i18n="ev-c3-d">A virtual evaluation panel where top student environmental stewards present their verified impact metrics directly to international corporate sponsors for CSR direct funding allocation.</p>
+                    </div>
+                    <div style="margin-top: 1.5rem;">
+                        <div class="info-row" style="padding: 0.5rem 0;"><span data-i18n="ev-aud">Audit Status</span><span data-i18n="ev-c3-audv">B2B Corporate</span></div>
+                        <button class="btn btn-outline" style="width: 100%; justify-content: center;" onclick="handleEventReg('summit')" data-i18n="ev-req-btn">Request Invite</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="card" style="margin-bottom: 2rem; padding: 1.5rem; text-align: center; border-left: 4px solid var(--accent);">
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;" data-i18n="ev-note">
+                    💡 <strong>Important Verification Protocol:</strong> All event submissions must comply with standard CertiFlora system data integrity logs. Fraudulent image layers or modified GPS coordinates will trigger automatic validation rejection by the server.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

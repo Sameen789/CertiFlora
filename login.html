@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Sign Up - CertiFlora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+    <div class="morph-blob blob-1"></div>
+    <div class="morph-blob blob-2"></div>
+
+    <header>
+        <div class="nav-container">
+            <a class="logo-block" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="webiste logo .jpeg" alt="CertiFlora Logo" class="logo-img" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&auto=format&fit=crop'">
+                </div>
+                <div class="logo-text">
+                    <h1>CertiFlora</h1>
+                    <p data-i18n="nav-sub">Eco Action. Verified.</p>
+                </div>
+            </a>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-links">
+                    <li><a class="nav-item" href="index.html" data-i18n="nav-home">Home</a></li>
+                    <li><a class="nav-item" href="dashboard.html" data-i18n="nav-dashboard">Dashboard</a></li>
+                    <li><a class="nav-item" href="leaderboard.html" data-i18n="nav-leaderboard">Leaderboard</a></li>
+                    <li><a class="nav-item" href="rewards.html" data-i18n="nav-rewards">Rewards Store</a></li>
+                    <li><a class="nav-item" href="events.html" data-i18n="nav-events">Events</a></li>
+                    <li><a class="nav-item" href="about.html" data-i18n="nav-about">About</a></li>
+                    <li>
+                        <select id="language-select" onchange="changeLanguage(this.value)" style="background: rgba(13, 27, 23, 0.8); color: var(--text-main); border: 1px solid var(--border); padding: 0.4rem 0.8rem; border-radius: 6px; font-family: inherit; cursor: pointer; font-size: 0.85rem; outline: none; margin-left: 0.5rem; font-weight: 500;">
+                            <option value="en">English</option>
+                            <option value="si">සිංහල</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                    <li><a class="nav-item active" style="border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 6px; background: rgba(16, 185, 129, 0.05);" href="login.html" data-i18n="nav-login">Login / Sign Up</a></li>
+                    <li><a class="btn" style="padding: 0.5rem 1rem; font-size: 0.85rem; text-decoration: none;" href="dashboard.html" data-i18n="nav-submit-btn">Submit Photo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="login-view" class="view-section active">
+            <div style="display: flex; justify-content: center; align-items: center; min-height: 65vh; padding: 1rem 0;">
+                <div class="card" style="width: 100%; max-width: 440px; padding: 2.5rem;">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <h3 id="auth-title" style="font-size: 1.8rem; font-weight: 800; margin-bottom: 0.5rem; letter-spacing: -0.5px;" data-i18n="lg-t">Welcome Back</h3>
+                        <p id="auth-subtitle" style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="lg-s">Sign in to manage your climate verification credentials.</p>
+                    </div>
+                    
+                    <form id="auth-form" onsubmit="event.preventDefault(); handleAuthSubmit();">
+                        <div id="name-field-block" style="margin-bottom: 1.25rem; display: none;">
+                            <label style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;" data-i18n="lg-f1">Full Name</label>
+                            <input type="text" placeholder="Dinush Dilhara" class="auth-input" id="input-name">
+                        </div>
+                        <div style="margin-bottom: 1.25rem;">
+                            <label style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;" data-i18n="lg-f2">Email Address</label>
+                            <input type="email" placeholder="name@school.com" required class="auth-input">
+                        </div>
+                        <div style="margin-bottom: 1.75rem;">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <label style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;" data-i18n="lg-f3">Password</label>
+                                <a href="#" style="font-size: 0.8rem; color: var(--accent); text-decoration: none;" data-i18n="lg-forgot">Forgot?</a>
+                            </div>
+                            <input type="password" placeholder="••••••••" required class="auth-input">
+                        </div>
+                        
+                        <button type="submit" id="auth-submit-btn" class="btn" style="width: 100%; justify-content: center; margin-bottom: 1.5rem;" data-i18n="lg-btn">Sign In</button>
+                    </form>
+                    
+                    <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted);">
+                        <span id="auth-switch-text" data-i18n="lg-switch-t">Don't have an account?</span> 
+                        <a id="auth-toggle-link" href="javascript:toggleAuthMode()" style="color: var(--accent); text-decoration: none; font-weight: 600; margin-left: 4px;" data-i18n="lg-switch-lnk">Sign Up</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer-text">&copy; 2026 CertiFlora Core Framework. Eco Action. Verified. Built for Next-Generation Planetary Regeneration.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
